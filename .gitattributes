@@ -1,0 +1,6 @@
+# The archived training and evaluation manifests hash the exact original bytes.
+* text=auto eol=lf
+experiment/** -text
+*.pt binary
+*.npz binary
+*.png binary

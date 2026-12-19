@@ -1,0 +1,5 @@
+# Versions used in the archived experiment. Install PyTorch for your device first.
+numpy==2.4.6
+torch==2.14.1
+scikit-learn==1.9.0
+matplotlib==3.11.0

@@ -1,0 +1,7 @@
+{
+ "groups":["CNN","CNNA","T","TP","TPA","TA","A","B","AB","AR"],
+ "seeds":[17,42,73,107,131],
+ "pilot_seed":101,"rates":[0.001,0.003],"pilot_epochs":25,"epochs":25,
+ "batch":128,"decay":0.01,
+ "goal":0.01,"max_clean_drop":0.01
+}

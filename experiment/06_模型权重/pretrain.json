@@ -1,0 +1,11 @@
+{
+ "04_改进算法设计/实验协议.md": "86f30b69e20f03b9a27ecaff8637cfb30db74b58db28b2b169132c65b8235c19",
+ "05_完整工程源码/train.py": "09fc4ba079468d510ec217763d5412f0fc9a84664f7208edc549aced00dcd217",
+ "05_完整工程源码/dataset.py": "b22320792371e26b990ccc0c83bb833643a2034354abfe6b61224838d491f917",
+ "05_完整工程源码/models/base.py": "2b6562f43ba33fdbe991909a3326cc04244dcff186abf86d2029e25c4f6d3f30",
+ "05_完整工程源码/models/build.py": "75fb7b900aab619ce6f963648b81bb87c365c562a9194a5863a334fed56a347e",
+ "05_完整工程源码/modules/layers.py": "cc82b7aaac9f3fb0c7e346a0ec81c4ba79ff8f4790f58fa23967def990601a9e",
+ "05_完整工程源码/configs/main.json": "55fe8ff7c36d29b495697c826b14d194fe9a6ef8ece3e1e468dc1d93252982f0",
+ "05_完整工程源码/data/split.csv": "f659163bf5a59edf720c357b5e7a3be45de924b2de296a2f217926a6c24cb698",
+ "05_完整工程源码/data/optdigits.tra": "e1b683cc211604fe8fd8c4417e6a69f31380e0c61d4af22e93cc21e9257ffedd"
+}
